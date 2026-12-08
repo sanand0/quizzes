@@ -65,6 +65,8 @@ These are interactive quizzes that I've created over the years, mostly about fil
         - "[Song 1](AMRaja-01.opus)"  # Links open in a new window
         - "[Jigsaw 1](j01.jpg)"  # `j*.jpg` are treated as jigsaw puzzles
         - "Any other Markdown content"
+        - question: "[Movie 6](j12.jpg)" # Optional precomputed answer hash
+          answerHash: <SHA-256 of transformed answer>
   ```
 - Answers are in a GitHub secret `ANSWERS_BASE64`, created via `base64 .secret.answers.yaml` with this structure:
   ```yaml

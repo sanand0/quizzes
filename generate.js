@@ -144,7 +144,11 @@ const footer = /* html */ `
 for (const [folder, { title, date, blog, transform, body, questions }] of Object.entries(quizzes)) {
   if (!questions) continue;
   const quiz = await Promise.all(
-    questions.map(async (q, i) => ({ q, a: await sha(transforms[transform ?? "mapEnglish"](answers[folder][i])) }))
+    questions.map(async (q, i) =>
+      typeof q === "string"
+        ? { q, a: await sha(transforms[transform ?? "mapEnglish"](answers[folder][i])) }
+        : { q: q.question, a: q.answerHash }
+    )
   );
   await Deno.mkdir(folder, { recursive: true });
   Deno.writeTextFile(

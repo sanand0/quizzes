@@ -299,6 +299,8 @@ quizzes:
       - "[Movie 3](j09.jpg)"
       - "[Movie 4](j10.jpg)"
       - "[Movie 5](j11.jpg)"
+      - question: "[Movie 6](j12.jpg)"
+        answerHash: 529c702f83253a133235e65caf43d4d9238cd80e990a72c01e8f19ddd2251a02
 
   jigsaw/hollywood-movies-4:
     title: Movie jigsaw quiz 4
@@ -593,6 +595,8 @@ quizzes:
       - "[Movie 3](j15.jpg)"
       - "[Movie 4](j16.jpg)"
       - "[Movie 5](j17.jpg)"
+      - question: "[Movie 6](j18.jpg)"
+        answerHash: 5f086893c135a0d53897ca2c861fe192e5cd39a0c3ef9e3eb99130220de80584
 
   tamil-lyrics/tms-sivaji-songs:
     title: Tamil song lyrics quiz – TMS Sivaji
